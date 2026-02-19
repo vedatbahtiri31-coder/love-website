@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For You ❤️</title>
+<style>
+body {
+  text-align: center;
+  font-family: Arial;
+  background-color: pink;
+  margin-top: 100px;
+}
+
+button {
+  font-size: 25px;
+  padding: 15px 30px;
+  margin: 20px;
+}
+</style>
+</head>
+<body>
+
+<h1>Will you be my girlfriend? ❤️</h1>
+
+<button onclick="yes()">Yes ❤️</button>
+<button onclick="no()">No</button>
+
+<p id="text"></p>
+
+<script>
+function yes() {
+  document.getElementById("text").innerHTML =
+  "You made me the happiest person ❤️";
+}
+
+function no() {
+  document.getElementById("text").innerHTML =
+  "Try clicking Yes 😄";
+}
+</script>
+
+</body>
+</html>
